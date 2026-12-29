@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grey Mountain Hoodie Cargo Set - Urban Vibe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-waves"></div>
+
+    <!-- Header -->
+    <header>
+        <nav class="nav-left">
+            <a href="index.html">← Back to Home</a>
+            <a href="index.html#collection">Marketplace</a>
+        </nav>
+        <div class="nav-right">
+            <a href="https://wa.me/923402740988" target="_blank">WhatsApp Order</a>
+        </div>
+    </header>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail">
+        <div class="detail-container">
+            
+            <!-- Left: Image with Neon Border -->
+            <div class="detail-img">
+                <img src="images/product14.jfif" alt="Grey Mountain Hoodie Cargo Set">
+            </div>
+
+            <!-- Right: Info -->
+            <div class="detail-info">
+                <span class="tag">🔥 STREETWEAR DROP</span>
+                <h2>Grey Mountain Hoodie Cargo Set</h2>
+                <p class="price">Rs. 6,000</p>
+                
+                <p class="desc">
+                    Charcoal grey oversized fleece hoodie paired with black multi-pocket cargo trousers. Comes styled with a crossbody bag and monochrome sneakers for a complete winter street look.
+                </p>
+
+                <p class="availability">✅ In Stock</p>
+
+                <!-- Size Selector -->
+                <div class="size-selector">
+                    <label>Select Size:</label>
+                    <select id="sizeSelect">
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                    </select>
+                </div>
+
+                <!-- WhatsApp Button -->
+                <a href="https://wa.me/923402740988?text=Hi!%20I%20want%20to%20order%20New%20York%20Hoodie%20with%20Trouser%20(Rs.%204,500)" class="whatsapp-order" target="_blank">
+                    💬 Order on WhatsApp
+                </a>
+
+                <a href="index.html" class="back-btn">← Back to Collection</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>📍 Tariq Road, Karachi, Pakistan</p>
+        <p>📞 +92 340 2740988</p>
+        <a href="https://wa.me/923402740988" class="whatsapp-btn" target="_blank">WhatsApp Us</a>
+        <p class="credit">Made by M Developer + Designer</p>
+    </footer>
+
+    <!-- Auto WhatsApp Message Script -->
+    <script>
+        const productName = document.querySelector('.detail-info h2').innerText;
+        const productPrice = document.querySelector('.price').innerText;
+        const waBtn = document.querySelector('.whatsapp-order');
+        if (waBtn) {
+            waBtn.href = "https://wa.me/923402740988?text=" + encodeURIComponent(`Hi! I want to order ${productName} (${productPrice})`);
+        }
+    </script>
+
+</body>
+</html>

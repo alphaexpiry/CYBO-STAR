@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Overshirt & Denim Set - Urban Vibe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-waves"></div>
+
+    <!-- Header -->
+    <header>
+        <nav class="nav-left">
+            <a href="index.html">← Back to Home</a>
+            <a href="index.html#collection">Marketplace</a>
+        </nav>
+        <div class="nav-right">
+            <a href="https://wa.me/923402740988" target="_blank">WhatsApp Order</a>
+        </div>
+    </header>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail">
+        <div class="detail-container">
+            
+            <!-- Left: Image with Neon Border -->
+            <div class="detail-img">
+                <img src="images/product16.jfif" alt="Black Overshirt & Denim Set">
+            </div>
+
+            <!-- Right: Info -->
+            <div class="detail-info">
+                <span class="tag">🔥 STREETWEAR DROP</span>
+                <h2>Black Overshirt & Denim Set</h2>
+                <p class="price">Rs. 5,200</p>
+                
+                <p class="desc">
+                    Rugged black button-up overshirt layered over a white inner tee, paired with dark washed denim jeans. Classic casual streetwear set with a sharp, modern edge.
+
+                <p class="availability">✅ In Stock</p>
+
+                <!-- Size Selector -->
+                <div class="size-selector">
+                    <label>Select Size:</label>
+                    <select id="sizeSelect">
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                    </select>
+                </div>
+
+                <!-- WhatsApp Button -->
+                <a href="https://wa.me/923402740988?text=Hi!%20I%20want%20to%20order%20New%20York%20Hoodie%20with%20Trouser%20(Rs.%204,500)" class="whatsapp-order" target="_blank">
+                    💬 Order on WhatsApp
+                </a>
+
+                <a href="index.html" class="back-btn">← Back to Collection</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>📍 Tariq Road, Karachi, Pakistan</p>
+        <p>📞 +92 340 2740988</p>
+        <a href="https://wa.me/923402740988" class="whatsapp-btn" target="_blank">WhatsApp Us</a>
+        <p class="credit">Made by M Developer + Designer</p>
+    </footer>
+
+    <!-- Auto WhatsApp Message Script -->
+    <script>
+        const productName = document.querySelector('.detail-info h2').innerText;
+        const productPrice = document.querySelector('.price').innerText;
+        const waBtn = document.querySelector('.whatsapp-order');
+        if (waBtn) {
+            waBtn.href = "https://wa.me/923402740988?text=" + encodeURIComponent(`Hi! I want to order ${productName} (${productPrice})`);
+        }
+    </script>
+
+</body>
+</html>
