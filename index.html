@@ -176,5 +176,23 @@
         <p class="credit">Made by M Developer + Designer</p>
     </footer>
 
+    <script>
+    // Jab user "View Details" par click kare, to scroll position yaad rakho
+    document.querySelectorAll('.btn, .bid-btn, .strip-card a, .fantasy-link').forEach(link => {
+        link.addEventListener('click', () => {
+            localStorage.setItem('cyboScrollPos', window.scrollY);
+        });
+    });
+
+    // Jab wapas index.html load ho, to saved position par jao
+    window.addEventListener('load', () => {
+        const pos = localStorage.getItem('cyboScrollPos');
+        if (pos !== null) {
+            window.scrollTo({ top: parseInt(pos), behavior: 'instant' });
+            localStorage.removeItem('cyboScrollPos');
+        }
+    });
+</script>
+
 </body>
 </html>
